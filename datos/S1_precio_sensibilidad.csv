@@ -1,0 +1,5 @@
+"grupo","n","media","p25","mediana","p75","escenario"
+"Sin menores",108172,99.0000988240949,68.55,91.695,120,"Precio válido, todas"
+"Con menores",9222,156.276796790284,110.5,149.18,196,"Precio válido, todas"
+"Sin menores",67416,98.0405523911238,68,90.9,120,"Precio válido, no canceladas"
+"Con menores",5972,151.42284996651,105,145,190,"Precio válido, no canceladas"
